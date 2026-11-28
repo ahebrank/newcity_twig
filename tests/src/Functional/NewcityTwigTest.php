@@ -4,6 +4,7 @@ namespace Drupal\Tests\newcity_twig\Functional;
 
 use Drupal\Tests\BrowserTestBase;
 use Drupal\Core\File\FileSystemInterface;
+use Drupal\taxonomy\Entity\Term;
 
 /**
  * A test for Twig extension.

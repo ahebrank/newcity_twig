@@ -127,7 +127,7 @@ class UglyExtension extends AbstractExtension {
    */
   public function textFormat($field) {
     $output = [];
-    foreach ($field as $f) {
+    foreach ($field as $fa) {
       // this is borrowed from https://api.drupal.org/api/drupal/core%21modules%21views%21src%21Plugin%21views%21area%21Text.php/function/Text%3A%3Arender/8.2.x
       $format = isset($fa->format) ? $fa->format : 'plain';
       if (isset($fa->value)) {
